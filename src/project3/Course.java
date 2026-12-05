@@ -1,33 +1,31 @@
 package project3;
 
-public abstract class Course extends Classroom{
-    private String CourseName;
-    private int CourseNumber;
+public class Course {
 
-    void setCourseName(String CourseName){
-        if("" == CourseName){
-            System.out.println("Invalid must input a course name.");
-        }
-        else{
-            this.CourseName = CourseName;
-        }
+    private String courseId;
+    private String courseName;
+    private int credits;
 
+    public Course(String courseId, String courseName, int credits) {
+        this.courseId = courseId;
+        this.courseName = courseName;
+        this.credits = credits;
     }
 
-    void setCourseNumber(int CourseNumber){
-        if(CourseNumber < 0){
-            System.out.println("Invalid Course Number must be greater than zero.");
-        }
-        else{
-            this.CourseNumber = CourseNumber;
-        }
+    public String getCourseId() {
+        return courseId;
     }
 
-    String getCourseName(){
-        return CourseName;
+    public String getCourseName() {
+        return courseName;
     }
 
-    int getCourseNumber(){
-        return CourseNumber;
+    public int getCredits() {
+        return credits;
+    }
+
+    public void display() {
+        System.out.println(courseId + " - " + courseName
+                + " (" + credits + " credits)");
     }
 }

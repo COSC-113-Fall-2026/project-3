@@ -1,0 +1,3 @@
+F001|Dr. Avery Smith|Computer Science
+F002|Prof. Morgan Chen|Biology
+F003|Dr. Riley Johnson|Mathematics

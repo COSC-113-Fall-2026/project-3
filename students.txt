@@ -1,0 +1,4 @@
+S1001|Jordan Lee|Computer Science
+S1002|Taylor Morgan|Biology
+S1003|Casey Rivera|Mathematics
+70069845|Alaric Seymour|Costume Design

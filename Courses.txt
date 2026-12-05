@@ -1,2 +1,2 @@
-Course Name: Physics
-Course Number: 37645
+7689354|Physics II|4
+7834659|Computer Science II|4

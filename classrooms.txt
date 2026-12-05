@@ -1,0 +1,3 @@
+Science-101|30|Projector, Computers
+Science-205|24|Smart Board
+Technology-310|20|Computers, Laboratory
