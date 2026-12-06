@@ -1,35 +1,32 @@
 package project3;
 
-public abstract class Classroom {
-    private String BuildingName;
-    private int RoomNum;
-    private int Capacity;
+public class Classroom {
 
-    void setBuildingName(String BuildingName){
-        if("" == BuildingName){
-            System.out.println("Invalid Building Name cannot be empty.");
-        }
-        else{
-            this.BuildingName = BuildingName;
-        }
+    private String roomId;
+    private int capacity;
+    private String equipment;
+
+    public Classroom(String roomId, int capacity, String equipment) {
+        this.roomId = roomId;
+        this.capacity = capacity;
+        this.equipment = equipment;
     }
 
-    void setRoomNum(int RoomNum){
-        if(RoomNum < 0){
-            System.out.println("Invalid Room Number cannot be negative");
-        }
-        else{
-            this.RoomNum = RoomNum;
-        }
+    public String getRoomId() {
+        return roomId;
     }
 
-    void setCapacity(int Capacity){
-        if(Capacity <= 0){
-            System.out.println("Invalid Room Capacity must be greater than zero.");
-        }
-        else{
-            this.Capacity = Capacity;
-        }
+    public int getCapacity() {
+        return capacity;
     }
 
+    public String getEquipment() {
+        return equipment;
+    }
+
+    public void display() {
+        System.out.println(roomId
+                + " | Capacity: " + capacity
+                + " | Equipment: " + equipment);
+    }
 }
